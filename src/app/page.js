@@ -6,7 +6,7 @@ function Home() {
       <main>
         <h1>Hello Next, it's me, Matthew!</h1>
       </main>
-      <footer>Copyright 202X</footer>
+      <footer> Page rendered on {new Date().toLocaleString()}</footer>
     </>
   );
 }
